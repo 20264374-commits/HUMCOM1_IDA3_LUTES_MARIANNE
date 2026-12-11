@@ -1,0 +1,117 @@
+:root {
+    --site-nav-width: 246px;
+    --site-nav-background: #4b0000;
+    --site-nav-foreground: #fff4d6;
+}
+
+body {
+    margin: 0 0 0 var(--site-nav-width);
+}
+
+.site-nav {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 10000;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: var(--site-nav-width);
+    min-height: 100vh;
+    padding: 26px 18px;
+    background: var(--site-nav-background);
+    color: var(--site-nav-foreground);
+    box-shadow: 4px 0 18px rgba(0, 0, 0, 0.18);
+}
+
+.site-nav-brand {
+    display: block;
+    padding: 8px 10px 22px;
+    border-bottom: 1px solid rgba(255, 244, 214, 0.28);
+    color: var(--site-nav-foreground);
+    font-family: Georgia, serif;
+    font-size: 1.15rem;
+    font-weight: bold;
+    letter-spacing: 0.07em;
+    line-height: 1.3;
+    text-decoration: none;
+}
+
+.site-nav-links {
+    min-width: 0;
+    display: grid;
+    align-content: start;
+    gap: 6px;
+}
+
+.site-nav-links a {
+    display: block;
+    padding: 12px 14px;
+    border-radius: 9px;
+    color: var(--site-nav-foreground);
+    font-family: Arial, sans-serif;
+    font-size: 0.98rem;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.site-nav-links a:hover,
+.site-nav-links a:focus-visible {
+    background-color: #c49a35;
+    color: #351000;
+}
+
+.site-nav-links a:focus-visible {
+    outline: 2px solid var(--site-nav-foreground);
+    outline-offset: 2px;
+}
+
+body .page-navigation,
+body .buttons {
+    left: calc(var(--site-nav-width) + 16px);
+}
+
+@media (max-width: 900px) {
+    body {
+        margin: 0;
+    }
+
+    .site-nav {
+        position: sticky;
+        top: 0;
+        width: 100%;
+        min-height: 0;
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 12px;
+    }
+
+    .site-nav-brand {
+        flex: 0 0 auto;
+        padding: 8px 12px 8px 4px;
+        border-right: 1px solid rgba(255, 244, 214, 0.28);
+        border-bottom: 0;
+        font-size: 0.95rem;
+    }
+
+    .site-nav-links {
+        display: flex;
+        flex: 1;
+        gap: 4px;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+    }
+
+    .site-nav-links a {
+        flex: 0 0 auto;
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+
+    body .page-navigation,
+    body .buttons {
+        left: 16px;
+        right: 16px;
+    }
+}
