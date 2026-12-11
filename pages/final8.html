@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Filipino Dishes - Page 8</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #d5a092;
+    color: #211b16;
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: clamp(16px, 3vw, 40px);
+    padding-bottom: 100px;
+}
+
+.container {
+    width: min(100%, 1440px);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(20px, 3vw, 40px);
+}
+
+.dish {
+    min-width: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: clamp(16px, 2vw, 24px);
+    align-content: start;
+    padding: clamp(18px, 2.2vw, 30px);
+    background-color: #f9eee8;
+    border: 1px solid rgba(62, 43, 20, 0.16);
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(62, 43, 20, 0.08);
+}
+
+.food-image {
+    width: 100%;
+    height: clamp(210px, 18vw, 300px);
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+h1 {
+    font-size: clamp(1.7rem, 1.35rem + 0.8vw, 2.15rem);
+    font-style: italic;
+    line-height: 1.15;
+    margin: 0 0 16px;
+}
+
+h2 {
+    font-family: Arial, sans-serif;
+    font-size: clamp(1.2rem, 1.05rem + 0.4vw, 1.45rem);
+    margin: 0 0 14px;
+}
+
+p {
+    font-size: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.ingredients {
+    grid-column: 1 / -1;
+    border-top: 1px solid #e8d8ba;
+    padding-top: 20px;
+}
+
+ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 28px;
+    margin: 0;
+    padding-left: 22px;
+}
+
+li {
+    font-size: clamp(0.98rem, 0.94rem + 0.18vw, 1.08rem);
+    line-height: 1.5;
+    padding-left: 3px;
+}
+
+.page-navigation {
+    position: fixed;
+    left: clamp(16px, 3vw, 40px);
+    right: clamp(16px, 3vw, 40px);
+    bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.nav-link {
+    min-width: 120px;
+    background-color: black;
+    color: white;
+    padding: 13px 24px;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    pointer-events: auto;
+}
+
+.nav-link:hover {
+    background-color: #49342f;
+    transform: translateY(-2px);
+}
+
+.nav-link:focus-visible {
+    outline: 3px solid #a34a3c;
+    outline-offset: 3px;
+}
+
+@media (max-width: 1100px) {
+    .container {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 850px;
+    }
+
+    .food-image {
+        height: clamp(230px, 32vw, 320px);
+    }
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 16px;
+        padding-bottom: 96px;
+    }
+
+    .dish {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .food-image {
+        height: clamp(190px, 55vw, 300px);
+    }
+
+    .ingredients {
+        grid-column: auto;
+    }
+
+    ul {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 7px;
+    }
+
+    .page-navigation {
+        left: 16px;
+        right: 16px;
+        bottom: 12px;
+    }
+
+    .nav-link {
+        min-width: 104px;
+        padding: 12px 18px;
+    }
+}
+</style>
+<link rel="stylesheet" href="../css/site-nav.css">
+</head>
+
+<body>
+<nav class="site-nav" aria-label="Main navigation">
+    <a class="site-nav-brand" href="final(1st page).html">FILIPINO<br>CUISINE</a>
+    <div class="site-nav-links">
+        <a href="final(1st page).html">Home</a>
+        <a href="final2.html">Recipes</a>
+        <a href="../index.html#history">History</a>
+        <a href="../index.html#about">About Us</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a href="../index.html#contacts">Contacts</a>
+    </div>
+</nav>
+
+<main class="container">
+    <article class="dish">
+        <img src="../images/adobong pusit.jpg" class="food-image" alt="Adobong pusit with squid and green chili">
+        <section class="dish-intro">
+            <h1>“ADOBONG PUSIT”</h1>
+            <p>
+            A Filipino seafood favorite of tender squid simmered
+            with soy sauce, vinegar, garlic, onions, and its own
+            ink for a rich, savory-sour sauce. Serve with steamed rice.
+            </p>
+        </section>
+        <section class="ingredients">
+            <h2>INGREDIENTS:</h2>
+            <ul>
+                <li>1 kg fresh squid, cleaned</li>
+                <li>¼ cup soy sauce</li>
+                <li>½ cup vinegar</li>
+                <li>1 medium onion, sliced</li>
+                <li>5 cloves garlic, minced</li>
+                <li>2 bay leaves</li>
+                <li>1 teaspoon whole peppercorns</li>
+                <li>2 tablespoons cooking oil</li>
+                <li>2 green finger chilies (optional)</li>
+                <li>½ cup water, if needed</li>
+                <li>Salt to taste</li>
+            </ul>
+        </section>
+    </article>
+
+    <article class="dish">
+        <img src="../images/halang halang.jpg" class="food-image" alt="Spicy Filipino chicken halang-halang">
+        <section class="dish-intro">
+            <h1>“HALANG-HALANG”</h1>
+            <p>
+            A spicy Filipino chicken stew with ginger,
+            lemongrass, chilies, and coconut milk. Its
+            warming broth and fragrant spices make it
+            a comforting meal with steamed rice.
+            </p>
+        </section>
+        <section class="ingredients">
+            <h2>INGREDIENTS:</h2>
+            <ul>
+                <li>1 kg chicken, cut into serving pieces</li>
+                <li>2 cups coconut milk</li>
+                <li>1 cup water</li>
+                <li>1 thumb-sized ginger, sliced</li>
+                <li>5 cloves garlic, minced</li>
+                <li>1 medium onion, chopped</li>
+                <li>2 stalks lemongrass, crushed</li>
+                <li>2–3 red chili peppers</li>
+                <li>2 green finger chilies, sliced</li>
+                <li>1 cup malunggay leaves</li>
+                <li>1 small sayote, sliced (optional)</li>
+                <li>2 tablespoons cooking oil</li>
+                <li>1 tablespoon fish sauce (patis)</li>
+                <li>Salt and pepper to taste</li>
+            </ul>
+        </section>
+    </article>
+</main>
+
+<nav class="page-navigation" aria-label="Page navigation">
+    <a href="final7.html" class="nav-link">BACK</a>
+    <a href="final9.html" class="nav-link">NEXT</a>
+</nav>
+
+</body>
+</html>

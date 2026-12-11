@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discover Filipino Cuisine</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffcc;
+}
+
+/* FOOD COLLAGE BACKGROUND */
+.food-background {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    z-index: -1;
+}
+
+.food-background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* LIGHT OVERLAY */
+.food-background::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 204, 0.35);
+}
+
+/* BANNERS */
+.banners {
+    display: flex;
+    justify-content: center;
+    height: 85px;
+    overflow: hidden;
+}
+
+.banner {
+    display: flex;
+    gap: 12px;
+    transform: rotate(8deg);
+}
+
+.flag {
+    width: 0;
+    height: 0;
+    border-left: 9px solid transparent;
+    border-right: 9px solid transparent;
+    border-top: 35px solid #e5ae31;
+}
+
+.flag:nth-child(4n+2) {
+    border-top-color: #32677b;
+}
+
+.flag:nth-child(4n+3) {
+    border-top-color: #f3b5c1;
+}
+
+.flag:nth-child(4n) {
+    border-top-color: #d83d43;
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    min-height: calc(100vh - 85px);
+    min-height: calc(100svh - 85px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: clamp(40px, 7vw, 80px) 20px;
+}
+
+/* TITLE */
+h1 {
+    color: #850000;
+    width: min(100%, 1100px);
+    font-size: clamp(1.9rem, 4.5vw, 3.75rem);
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1.15;
+    text-shadow: 2px 2px 5px white;
+}
+
+/* SUBTITLE */
+.subtitle {
+    color: #333;
+    width: min(100%, 900px);
+    font-size: clamp(0.95rem, 1.4vw, 1.2rem);
+    font-weight: bold;
+    font-style: italic;
+    margin-top: clamp(14px, 2vw, 22px);
+    line-height: 1.7;
+    text-shadow: 1px 1px 5px white;
+}
+
+/* EXPLORE BUTTON */
+.explore-btn {
+    display: inline-block;
+    max-width: 100%;
+    margin-top: clamp(28px, 4vw, 44px);
+    padding: clamp(18px, 2.5vw, 30px) clamp(24px, 6vw, 75px);
+    background: linear-gradient(#a83e37, #80302a);
+    color: white;
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: clamp(1.25rem, 3vw, 2.2rem);
+    border-radius: 60px;
+    box-shadow: 0 12px 0 #54201c;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    transform: translateY(5px);
+    box-shadow: 0 7px 0 #54201c;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .food-background {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+    }
+
+}
+
+@media (max-width: 480px) {
+    .hero {
+        min-height: calc(100vh - 60px);
+        min-height: calc(100svh - 60px);
+        padding: 36px 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SIX FILIPINO FOOD BACKGROUND PICTURES -->
+<div class="food-background">
+
+    <!-- ADOBO -->
+    <img src="https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/chicken_adobo.jpg" alt="Chicken Adobo">
+
+    <!-- TINOLA -->
+    <img src="https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/tinola_soup.jpg" alt="Chicken Tinola">
+
+    <!-- SINIGANG -->
+    <img src="https://images.getrecipekit.com/20260121050152-gemini_generated_image_4wfiko4wfiko4wfi.png?aspect_ratio=1%3A1&quality=90" alt="Sinigang">
+
+    <!-- LECHON -->
+    <img src="https://travelfoodatlas.com/wp-content/uploads/2021/05/filipino-lechon.jpg" alt="Lechon">
+
+    <!-- LUMPIA -->
+    <img src="https://pagesmith-cdn.com/97394d4a/images/crispy-filipino-lumpia-lumpiang-shanghai-1536.webp" alt="Lumpia">
+
+    <!-- PANCIT -->
+    <img src="https://fedandfit.com/wp-content/uploads/2022/02/230404_pancit-30-500x500.jpg" alt="Pancit">
+
+</div>
+
+
+<!-- MAIN CONTENT -->
+<section class="hero">
+
+    <h1>
+        DISCOVER THE DELICIOUS<br>
+        TASTE OF FILIPINO CUISINE
+    </h1>
+
+    <p class="subtitle">
+        EXPLORE THE RICH FLAVOR, TRADITIONAL DISHES, AND AUTHENTIC<br>
+        RECIPES OF THE PHILIPPINES.
+    </p>
+
+    <a href="../index.html" class="explore-btn">
+        Explore Filipino Foods --&gt;
+    </a>
+
+</section>
+
+</body>
+</html>

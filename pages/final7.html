@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Filipino Dishes - Page 7</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #edb957;
+    color: #211b16;
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: clamp(16px, 3vw, 40px);
+    padding-bottom: 100px;
+}
+
+.container {
+    width: min(100%, 1440px);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(20px, 3vw, 40px);
+}
+
+.dish {
+    min-width: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: clamp(16px, 2vw, 24px);
+    align-content: start;
+    padding: clamp(18px, 2.2vw, 30px);
+    background-color: #fff3d4;
+    border: 1px solid rgba(62, 43, 20, 0.16);
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(62, 43, 20, 0.08);
+}
+
+.food-image {
+    width: 100%;
+    height: clamp(210px, 18vw, 300px);
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+h1 {
+    font-size: clamp(1.7rem, 1.35rem + 0.8vw, 2.15rem);
+    font-style: italic;
+    line-height: 1.15;
+    margin: 0 0 16px;
+}
+
+h2 {
+    font-family: Arial, sans-serif;
+    font-size: clamp(1.2rem, 1.05rem + 0.4vw, 1.45rem);
+    margin: 0 0 14px;
+}
+
+p {
+    font-size: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.ingredients {
+    grid-column: 1 / -1;
+    border-top: 1px solid #e8d8ba;
+    padding-top: 20px;
+}
+
+ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 28px;
+    margin: 0;
+    padding-left: 22px;
+}
+
+li {
+    font-size: clamp(0.98rem, 0.94rem + 0.18vw, 1.08rem);
+    line-height: 1.5;
+    padding-left: 3px;
+}
+
+.page-navigation {
+    position: fixed;
+    left: clamp(16px, 3vw, 40px);
+    right: clamp(16px, 3vw, 40px);
+    bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.nav-link {
+    min-width: 120px;
+    background-color: black;
+    color: white;
+    padding: 13px 24px;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    pointer-events: auto;
+}
+
+.nav-link:hover {
+    background-color: #49342f;
+    transform: translateY(-2px);
+}
+
+.nav-link:focus-visible {
+    outline: 3px solid #c49a35;
+    outline-offset: 3px;
+}
+
+@media (max-width: 1100px) {
+    .container {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 850px;
+    }
+
+    .food-image {
+        height: clamp(230px, 32vw, 320px);
+    }
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 16px;
+        padding-bottom: 96px;
+    }
+
+    .dish {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .food-image {
+        height: clamp(190px, 55vw, 300px);
+    }
+
+    .ingredients {
+        grid-column: auto;
+    }
+
+    ul {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 7px;
+    }
+
+    .page-navigation {
+        left: 16px;
+        right: 16px;
+        bottom: 12px;
+    }
+
+    .nav-link {
+        min-width: 104px;
+        padding: 12px 18px;
+    }
+}
+</style>
+<link rel="stylesheet" href="../css/site-nav.css">
+</head>
+
+<body>
+<nav class="site-nav" aria-label="Main navigation">
+    <a class="site-nav-brand" href="final(1st page).html">FILIPINO<br>CUISINE</a>
+    <div class="site-nav-links">
+        <a href="final(1st page).html">Home</a>
+        <a href="final2.html">Recipes</a>
+        <a href="../index.html#history">History</a>
+        <a href="../index.html#about">About Us</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a href="../index.html#contacts">Contacts</a>
+    </div>
+</nav>
+
+<main class="container">
+    <article class="dish">
+        <img src="../images/sinigang.jpg" class="food-image" alt="A bowl of Filipino sinigang soup">
+        <section class="dish-intro">
+            <h1>“SINIGANG NA ISDA”</h1>
+            <p>
+            A classic Filipino comfort food with tender fish,
+            tomatoes, onions, radish, eggplant, and kangkong
+            simmered in a savory tamarind broth. Serve hot
+            with steamed rice.
+            </p>
+        </section>
+        <section class="ingredients">
+            <h2>INGREDIENTS:</h2>
+            <ul>
+                <li>1 kg fish head or fish slices</li>
+                <li>1 packet sinigang sa sampalok mix</li>
+                <li>2 medium tomatoes, quartered</li>
+                <li>1 medium onion, quartered</li>
+                <li>1 medium labanos (radish), sliced</li>
+                <li>1 small eggplant, sliced</li>
+                <li>5 pieces okra</li>
+                <li>1 bunch kangkong</li>
+                <li>2 green finger chilies (siling pangsigang)</li>
+                <li>6–8 cups water</li>
+                <li>2 tablespoons fish sauce (patis)</li>
+                <li>Salt and pepper to taste</li>
+            </ul>
+        </section>
+    </article>
+
+    <article class="dish">
+        <img src="../images/kiniing.jpg" class="food-image" alt="Filipino grilled pork dish">
+        <section class="dish-intro">
+            <h1>“DINAKDAKAN”</h1>
+            <p>
+            A popular Ilocano dish made with grilled pork,
+            onions, ginger, green chilies, and calamansi.
+            Its savory, tangy flavor makes it a favorite
+            appetizer or a hearty meal with rice.
+            </p>
+        </section>
+        <section class="ingredients">
+            <h2>INGREDIENTS:</h2>
+            <ul>
+                <li>500 g pork belly</li>
+                <li>500 g pork ears</li>
+                <li>100 g pork liver</li>
+                <li>1 medium onion, chopped</li>
+                <li>1 thumb-sized ginger, minced</li>
+                <li>3 cloves garlic, minced</li>
+                <li>2 green finger chilies, sliced</li>
+                <li>3 tablespoons calamansi juice</li>
+                <li>2 tablespoons vinegar</li>
+                <li>3 tablespoons mayonnaise (optional)</li>
+                <li>1 tablespoon cooking oil</li>
+                <li>Salt and pepper to taste</li>
+            </ul>
+        </section>
+    </article>
+</main>
+
+<nav class="page-navigation" aria-label="Page navigation">
+    <a href="final6.html" class="nav-link">BACK</a>
+    <a href="final8.html" class="nav-link">NEXT</a>
+</nav>
+
+</body>
+</html>

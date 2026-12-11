@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Filipino Dishes</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #803000;
+    color: #fff0cf;
+    font-family: Georgia, serif;
+    padding: 18px 15px 96px;
+}
+
+/* MAIN LAYOUT */
+.container {
+    width: min(100%, 1440px);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(20px, 3vw, 40px);
+}
+
+/* FOOD IMAGES */
+.food-image {
+    width: 100%;
+    height: clamp(210px, 19vw, 300px);
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.dish {
+    min-width: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: clamp(16px, 2vw, 24px);
+    align-content: start;
+    padding: clamp(18px, 2.2vw, 30px);
+    background-color: rgba(255, 240, 207, 0.08);
+    border: 1px solid rgba(255, 240, 207, 0.24);
+    border-radius: 18px;
+}
+
+/* FOOD TITLES */
+h1 {
+    font-size: clamp(1.7rem, 1.35rem + 0.8vw, 2.35rem);
+    font-weight: bold;
+    font-style: italic;
+    text-align: left;
+    color: #fff0cf;
+    margin: 0 0 16px;
+    line-height: 1.15;
+}
+
+/* INGREDIENT TITLES */
+h2 {
+    font-size: clamp(1.2rem, 1.05rem + 0.4vw, 1.45rem);
+    margin: 0 0 14px;
+    font-family: Arial, sans-serif;
+    color: #fff0cf;
+}
+
+/* DESCRIPTION */
+p {
+    font-size: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+    font-weight: bold;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* INGREDIENTS */
+.ingredients {
+    grid-column: 1 / -1;
+    border-top: 1px solid rgba(255, 240, 207, 0.24);
+    padding-top: 20px;
+}
+
+ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 28px;
+    margin: 0;
+    padding-left: 22px;
+}
+
+li {
+    font-size: clamp(0.98rem, 0.94rem + 0.18vw, 1.08rem);
+    line-height: 1.5;
+    padding-left: 3px;
+}
+
+/* PAGE NAVIGATION */
+.page-navigation {
+    position: fixed;
+    left: clamp(12px, 2vw, 24px);
+    right: clamp(12px, 2vw, 24px);
+    bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 1000;
+    pointer-events: none;
+}
+
+.nav-button {
+    display: block;
+    width: clamp(104px, 13vw, 168px);
+    padding: 12px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 0.3s;
+    pointer-events: auto;
+}
+
+.nav-button:hover {
+    background-color: #c49a35;
+    color: #40302f;
+}
+
+@media (max-width: 1100px) {
+    .container {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 850px;
+    }
+
+    .food-image {
+        height: clamp(230px, 32vw, 320px);
+    }
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 16px;
+        padding-bottom: 96px;
+    }
+
+    .dish {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .food-image {
+        height: clamp(190px, 55vw, 300px);
+    }
+
+    .ingredients {
+        grid-column: auto;
+    }
+
+    ul {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 7px;
+    }
+
+    .page-navigation {
+        left: 12px;
+        right: 12px;
+    }
+}
+</style>
+<link rel="stylesheet" href="../css/site-nav.css">
+</head>
+
+<body>
+<nav class="site-nav" aria-label="Main navigation">
+    <a class="site-nav-brand" href="final(1st page).html">FILIPINO<br>CUISINE</a>
+    <div class="site-nav-links">
+        <a href="final(1st page).html">Home</a>
+        <a href="final2.html">Recipes</a>
+        <a href="../index.html#history">History</a>
+        <a href="../index.html#about">About Us</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a href="../index.html#contacts">Contacts</a>
+    </div>
+</nav>
+
+<!-- FOOD CONTENT -->
+<div class="container">
+
+    <article class="dish">
+        <img src="../images/kare-kare.jpg" class="food-image" alt="Kare-Kare">
+        <section class="dish-intro">
+            <h1>“KARE - KARE”</h1>
+            <p>
+            “Chicken Adobo is a classic Filipino
+            dish cooked with soy sauce, vinegar,
+            garlic, peppercorns, and bay leaves.
+            It's savory, slightly sour, and
+            delicious with hot steamed rice!
+            </p>
+        </section>
+        <section class="ingredients">
+            <h2>INGREDIENTS:</h2>
+            <ul>
+                <li>1 kg beef or oxtail</li>
+                <li>½ cup peanut butter</li>
+                <li>½ cup ground roasted peanuts</li>
+                <li>2 pieces eggplant, sliced</li>
+                <li>1 bunch sitaw, cut into pieces</li>
+                <li>1 bunch pechay</li>
+                <li>1 banana heart (optional)</li>
+                <li>1 onion, chopped</li>
+                <li>4 cloves garlic, minced</li>
+                <li>4-6 cups water</li>
+                <li>2 tbsp cooking oil</li>
+                <li>2 tbsp rice flour (to thicken)</li>
+                <li>Salt and pepper to taste</li>
+                <li>Bagoong for serving</li>
+            </ul>
+        </section>
+    </article>
+
+    <article class="dish">
+        <img src="../images/pakbet.jpg" class="food-image" alt="Pinakbet">
+        <section class="dish-intro">
+            <h1>“PINAKBET”</h1>
+            <p>
+            A traditional Filipino vegetable dish!
+            This recipe makes a delicious and savory
+            mix of fresh vegetables such as kalabasa,
+            eggplant, okra, ampalaya, and sitaw,
+            cooked with pork and bagoong for a
+            flavorful Filipino taste. Perfect with
+            hot steamed rice! 🇵🇭
+            </p>
+        </section>
+        <section class="ingredients">
+            <h2>INGREDIENTS:</h2>
+            <ul>
+                <li>250 g pork belly, sliced</li>
+                <li>1 small kalabasa (squash), cubed</li>
+                <li>1 medium eggplant, sliced</li>
+                <li>5 pieces okra</li>
+                <li>1 medium ampalaya, sliced</li>
+                <li>8-10 pieces sitaw, cut into pieces</li>
+                <li>2 medium tomatoes, chopped</li>
+                <li>1 medium onion, chopped</li>
+                <li>4 cloves garlic, minced</li>
+                <li>2 tablespoons bagoong alamang</li>
+                <li>1 cup water</li>
+                <li>2 tablespoons cooking oil</li>
+                <li>Salt and pepper to taste</li>
+            </ul>
+        </section>
+    </article>
+
+</div>
+
+<nav class="page-navigation" aria-label="Page navigation">
+    <a href="final 4.html" class="nav-button">BACK</a>
+    <a href="final6.html" class="nav-button">NEXT</a>
+</nav>
+
+</body>
+</html>
