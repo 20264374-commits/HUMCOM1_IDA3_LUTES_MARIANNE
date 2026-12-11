@@ -1,13 +1,14 @@
- HUMCOM1_IDA3_LUTES_MARIANNE
+# HUMCOM1_IDA3_LUTES_MARIANNE
 
-SECTION
-IDA-3
+**Section:** IDA-3  
+**Theme:** Filipino Cuisine
 
-THEME
-ILIPINO CUISINE
+## Project Structure
 
-index.html
-pages
-css
-images
-docs
+```text
+HUMCOM1_IDA3_LUTES_MARIANNE/
+├── index.html
+├── pages/
+├── css/
+├── images/
+└── docs/
